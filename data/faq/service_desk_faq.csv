@@ -1,0 +1,5 @@
+title,route,question,answer,owner
+VPN AUTH_FAILED,network,Що означає помилка VPN AUTH_FAILED?,AUTH_FAILED означає неправильний пароль або заблокований акаунт. Спочатку виконайте скидання пароля; якщо акаунт заблокований терміново, створіть заявку Account unlock.,Network Operations
+MFA reset,access,Як відновити MFA після втрати телефона?,Створіть заявку MFA reset, вкажіть корпоративну пошту, відділ і телефон для відеопідтвердження. IT відповідає протягом 4 робочих годин.,Service Desk
+Suspicious email,security,Куди повідомляти про підозрілий лист?,Не відкривайте вкладення і не переходьте за посиланнями. Перешліть лист на security@example.internal з темою Suspicious email.,IT Security Team
+Laptop replacement,service,Як замінити несправний ноутбук?,Створіть заявку Hardware issue, додайте модель, серійний номер, фото проблеми та місто користувача. Критична заміна має пріоритет P2.,Service Desk

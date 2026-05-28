@@ -1,0 +1,6 @@
+title,route,question,answer,owner
+CRM viewer SLA,service,Скільки часу займає CRM viewer доступ?,CRM viewer або sales доступ надається протягом 1 робочого дня після заявки CRM access з погодженням керівника.,Service Desk
+GitHub SSO issue,access,Що робити якщо не видно GitHub репозиторій?,Після додавання в команду користувач має вийти й повторно увійти через SSO. Якщо репозиторій досі не видно, Service Desk перевіряє SAML-групи.,Engineering IT
+Mailbox full,service,Що означає MAILBOX_FULL?,MAILBOX_FULL означає, що поштова скринька досягла ліміту 25 GB. Користувач має очистити старі вкладення або створити заявку Mailbox quota increase з погодженням керівника.,Service Desk
+Data deletion,security,Як запросити видалення регульованих даних?,Потрібно створити заявку Data deletion request і вказати тип даних, систему, причину, власника даних і юридичне погодження. Service Desk передає заявку власнику системи та Legal.,Legal
+Offboarding mailbox,access,На скільки днів можна зберегти поштову скриньку після звільнення?,Поштова скринька може бути переведена в shared mailbox на 30 днів за погодженням Legal або керівника.,HR IT

@@ -1,0 +1,14 @@
+.venv/
+.env
+.chroma/
+.chat_history.sqlite3
+.bot.log
+.idea/
+tmp/
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.ipynb
+Report.docx
+.pytest_cache/
+.DS_Store

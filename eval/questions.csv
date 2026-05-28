@@ -1,0 +1,9 @@
+question,expected_route,expected_source_contains
+Що робити якщо VPN показує AUTH_FAILED?,network,vpn_troubleshooting.md
+Як відновити MFA після втрати телефона?,access,password_reset.md
+Куди переслати підозрілий лист?,security,security_policy.md
+Який SLA на критичну заміну ноутбука?,service,equipment_requests.md
+Що означає помилка MAILBOX_FULL?,service,email_troubleshooting.md
+Як отримати доступ до GitHub Enterprise репозиторію?,access,software_access.md
+Що має зробити HR перед onboarding нового співробітника?,service,onboarding_offboarding.md
+Як запросити видалення регульованих даних?,security,data_retention_policy.md
